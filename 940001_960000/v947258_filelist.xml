@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>616833024</cowsize>
+<payloadOffset>742</payloadOffset>
+<fileHash>yXt8Lk2+Tn6FdY8baymixVJasQ+9z9HTfsYINnvQHjI=</fileHash>
+<fileSize>221284599</fileSize>
+<metadataHash>TVe2HL5wMBaRrfGSqpiYFD234eTsahXKnttuglyHNZo=</metadataHash>
+<metadataSize>16021</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_NTX-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_NTX-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_NTX-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>42A4D091DF14DC8E1DD4AD97EAEAB29C38F200837B959ED39EB45DE6662B026D</sha256>
+<size>221291744</size>
+</file>
+</files>
+</root>

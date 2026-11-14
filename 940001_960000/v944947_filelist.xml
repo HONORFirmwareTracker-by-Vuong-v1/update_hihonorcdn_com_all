@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>616833024</cowsize>
+<payloadOffset>742</payloadOffset>
+<fileHash>DzLLP986eHEuqWfNCPWZMpk8iV98/iEBfvZ0EJARKtY=</fileHash>
+<fileSize>221278207</fileSize>
+<metadataHash>6Ceha/bhufJDi5vYS9/zkNgQzb9yW0vxX/qyePdigmE=</metadataHash>
+<metadataSize>16021</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_JLH-AN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_JLH-AN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_JLH-AN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>7189A3C9466472BD55CC2B5A7568C040606B6F2138AA2A6BA176F8D7B64D3B50</sha256>
+<size>221285352</size>
+</file>
+</files>
+</root>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<supportPKI>0</supportPKI>
+<packageType>full</packageType>
+<packageSolution>res</packageSolution>
+<files>
+<file>
+<spath>update_resource.zip</spath>
+<dpath>update_resource.zip</dpath>
+<operation>c</operation>
+<sha256>D504790B5CCFC43D9705A556EE7629214851A6BC6AEEA8D026B2EB011C78EEE3</sha256>
+<size>28511996</size>
+<installSize>30783513</installSize>
+</file>
+</files>
+</root>

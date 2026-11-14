@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>616833024</cowsize>
+<payloadOffset>742</payloadOffset>
+<fileHash>t6m64mG2TngGkd++vEZiCEMv2VOh16VHdfFTeY/J7xk=</fileHash>
+<fileSize>101057696</fileSize>
+<metadataHash>Dblq5y5cgXsNC9MXG7YFQf6O8Gej/ZYvR70XjTX6bJI=</metadataHash>
+<metadataSize>15874</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_TFY-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_TFY-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_TFY-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>7BFDAB61FFA623313C4BC47DD85A90F689898C6BFBF181322ABFF4839E212347</sha256>
+<size>101064839</size>
+</file>
+</files>
+</root>

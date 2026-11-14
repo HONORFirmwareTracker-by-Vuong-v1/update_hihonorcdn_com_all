@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>616833024</cowsize>
+<payloadOffset>718</payloadOffset>
+<fileHash>fzZKMYopkoHauQeH8b8nc+gb9NXy1AhhF/4jKQSf26A=</fileHash>
+<fileSize>332535</fileSize>
+<metadataHash>kLUvt5IYCqR4EDa+eTpXDrzMDYOqP1NqVjzkiurTXfU=</metadataHash>
+<metadataSize>15485</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_NTX-AN10_all_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_NTX-AN10_all_cn.zip</spath>
+<dpath>update_full_cust_NTX-AN10_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>47C3E68E38B2093BBA5449DFB647015AD97F6581021981E08D067C8B19B47C69</sha256>
+<size>339653</size>
+</file>
+</files>
+</root>

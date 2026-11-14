@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>616833024</cowsize>
+<payloadOffset>743</payloadOffset>
+<fileHash>J9Jy3jXLToxNGsSuE2yvgHPWR6D03Gmt2/YAjJq3SLU=</fileHash>
+<fileSize>107687709</fileSize>
+<metadataHash>C/3OnUBcawMI3MUTgByh3LPqRE2fVOdx55/NeE54F78=</metadataHash>
+<metadataSize>15883</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_RKY-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_RKY-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_RKY-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>B02C790D289964D31E0E7A47AD254190BA4C4CF54940914DF6570411FE5A3489</sha256>
+<size>107694854</size>
+</file>
+</files>
+</root>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>44179456</cowsize>
+<payloadOffset>718</payloadOffset>
+<fileHash>VlsGh7je+l77Fh5GT+Q5rWpJevl70tZsqzVKMySXMk0=</fileHash>
+<fileSize>302369</fileSize>
+<metadataHash>uztZLxOcUeAStVrdhqA/qAXnmWkLo6j3AOCbb2UzTUk=</metadataHash>
+<metadataSize>1079</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_RKY-AN10_all_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_RKY-AN10_all_cn.zip</spath>
+<dpath>update_full_cust_RKY-AN10_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>64B0ADCD60C30B27737F043B43F7F3EB96103CFBA7B6FF7DEAFDDD396AAB7492</sha256>
+<size>309484</size>
+</file>
+</files>
+</root>

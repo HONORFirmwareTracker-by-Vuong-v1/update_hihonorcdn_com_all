@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>44179456</cowsize>
+<payloadOffset>717</payloadOffset>
+<fileHash>zOWWvxmRSuYfWtixKUpVXuUw5WLsSiNi6j3oB+2fqUU=</fileHash>
+<fileSize>303393</fileSize>
+<metadataHash>9MEr/p7mgllMp07Z2A8mqfbiMXeaMsXbAOfjAZ8oEBI=</metadataHash>
+<metadataSize>1079</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_GIA-AN00_all_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_GIA-AN00_all_cn.zip</spath>
+<dpath>update_full_cust_GIA-AN00_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>049DAB6E6E4479AEBFC6CCED8A0A325875B34DA991FB0DD9D0175B60EF52ABC9</sha256>
+<size>310510</size>
+</file>
+</files>
+</root>

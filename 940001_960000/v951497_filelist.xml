@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<supportPKI>0</supportPKI>
+<packageType>full</packageType>
+<packageSolution>res</packageSolution>
+<files>
+<file>
+<spath>light_update.zip</spath>
+<dpath>light_update.zip</dpath>
+<operation>c</operation>
+<sha256>66E67A14C41F9E56D9E8EDF259CD2F409B949C3710722A48D4A08BCED77EEDFA</sha256>
+<size>6676</size>
+<installSize>2104193</installSize>
+</file>
+</files>
+</root>
