@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>799</payloadOffset>
+<fileHash>H9Cdru57qKQ4TqnMzlYm4NTM6D6hztMOs0OTRgcP1+M=</fileHash>
+<fileSize>345379891</fileSize>
+<metadataHash>V/216q7YhnXsUH4IlN27JT4UL//xnPs/P7z54eodU0s=</metadataHash>
+<metadataSize>16296</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_CLK-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_CLK-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_CLK-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>E89527D11EF18338E19091E36F17B97A7CBA34A7951AF7E684B9321207DD0E3C</sha256>
+<size>345387092</size>
+</file>
+</files>
+</root>

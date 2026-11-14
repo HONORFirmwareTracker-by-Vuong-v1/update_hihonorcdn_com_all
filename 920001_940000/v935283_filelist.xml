@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1715195608</compressCowSize>
+<cowsize>2710070272</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>ZguaZEHCIWtXuS3DFg8XbPYhvUlmT+HSxCjkOuxdD5k=</fileHash>
+<fileSize>1590650890</fileSize>
+<metadataHash>GLHheScA+hicioLAeKYpoM9aZVh+TeLJknO9tFzuC3o=</metadataHash>
+<metadataSize>72259</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_ELP-AN00_all_cn_R103.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_ELP-AN00_all_cn_R103.zip</spath>
+<dpath>update_full_preload_ELP-AN00_all_cn_R103.zip</dpath>
+<operation>c</operation>
+<sha256>A06A0288CD9C9923C2F281A5195A96FA442D8A1DA424AFB3EB92DE1F69CF529E</sha256>
+<size>1590658108</size>
+</file>
+</files>
+</root>

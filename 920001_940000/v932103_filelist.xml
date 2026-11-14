@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>2402164736</cowsize>
+<payloadOffset>799</payloadOffset>
+<fileHash>ko/GcXRhLxSSv2bKBde2Wwuk7+tSq5OW/+FAtjhyvmo=</fileHash>
+<fileSize>729815971</fileSize>
+<metadataHash>rVAiJMoECRpIFilS6XCGNVyWkEF1AZexq4EUPJOuU70=</metadataHash>
+<metadataSize>63384</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_MLA-W09_def_eea_R201.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_MLA-W09_def_eea_R201.zip</spath>
+<dpath>update_full_preload_MLA-W09_def_eea_R201.zip</dpath>
+<operation>c</operation>
+<sha256>16BACC32C7760F356B41EE47B1F7DBF6166595343FA95285145EDD2DDCC6B7A3</sha256>
+<size>729823176</size>
+</file>
+</files>
+</root>

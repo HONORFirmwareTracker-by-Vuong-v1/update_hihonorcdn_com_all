@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>774</payloadOffset>
+<fileHash>poQB1XVBWJVssj+zS7qr5Y1AdhGk++M6i+P4h+h3Hgs=</fileHash>
+<fileSize>152039</fileSize>
+<metadataHash>vpRRWIVvyXHYYAPqxvvvnps8n9ngYUnlTvabn0E5hYU=</metadataHash>
+<metadataSize>1077</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_HEY2-W19_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_HEY2-W19_all_cn.zip</spath>
+<dpath>update_full_cust_HEY2-W19_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>DBCB13B1AA2C4B066A588248B0F74A4B8BC7B4462049CBF3D09102A285EBBDC2</sha256>
+<size>159207</size>
+</file>
+</files>
+</root>

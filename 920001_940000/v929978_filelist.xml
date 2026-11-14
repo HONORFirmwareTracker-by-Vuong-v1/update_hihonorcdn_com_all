@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>2</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>774</payloadOffset>
+<fileHash>a3z/v5F2YMa8bnnSMjz2pM/Qti8YxFwD2LJYsmFDtYQ=</fileHash>
+<fileSize>152071</fileSize>
+<metadataHash>V9gOB+9TolMM5zxBF2N+qK+TTb/XuBAEm4Vzq5ux3Do=</metadataHash>
+<metadataSize>1077</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_ROD-W09S_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_ROD-W09S_all_cn.zip</spath>
+<dpath>update_full_cust_ROD-W09S_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>93A5C1BD5375352A6FA9E210BA70E3E14D2E53D64A6F550C4A32520C2D306CCA</sha256>
+<size>159243</size>
+</file>
+</files>
+</root>

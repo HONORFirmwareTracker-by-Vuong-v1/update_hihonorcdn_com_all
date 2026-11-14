@@ -1,0 +1,18 @@
+v927916 send: b'GET /TDS/data/bl/files/v927916/f1/full/hy.zip%0Ackb.zip%0Asr-Cyrl.zip%0Aha.zip HTTP/1.1\r\nHost: update.hihonorcdn.com\r\nUser-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/145.0\r\nAccept-Encoding: gzip, deflate, zstd\r\nAccept: */*\r\nConnection: keep-alive\r\n\r\n'
+reply: 'HTTP/1.1 400 Bad Request\r\n'
+header: Date: Sat, 14 Nov 2026 10:50:03 GMT
+header: Content-Type: application/xml
+header: Set-Cookie: tgw_l7_route=3fa61681be6d23106c68262f670520b7; Expires=Sat, 14-Nov-2026 11:00:03 GMT; Path=/; sameSite=None; Secure
+header: Server: nginx
+header: Content-Disposition: attachment; filename="hy.zip ckb.zip sr-Cyrl.zip ha.zip";
+header: x-cos-request-id: NmFmODNjZGJfOGE3OWRjMWNfZWZiNl8xYmFmOTky
+header: x-cos-trace-id: OGVmYzZiMmQzYjA2OWNhODk0NTRkMTBiOWVmMDAxODc1NGE1MWY0MzY2NTg1MzM1OTY3MDliYzY2YTQ0ZThhMGVjZDdhNTA3MWQ0ZjE4NWNhYjYzMTYzMTU0NzkzNDky
+header: X-Cache-Lookup: Cache Miss
+header: Age: 0
+header: Content-Length: 368
+header: X-NWS-LOG-UUID: 6217098627601805932
+header: Connection: keep-alive
+header: X-Cache-Lookup: Cache Miss http://update.hihonorcdn.com/TDS/data/bl/files/v927916/f1/full/hy.zip
+ckb.zip
+sr-Cyrl.zip
+ha.zip

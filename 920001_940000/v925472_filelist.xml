@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>docscan</pluginName>
+	<versionCode>110184006</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>abe68e1ec553827890075800ace7416800670bbba21175c24eaa83bc5dcba461</sha256>
+			<size>8751267</size>
+		</file>
+	</files>
+</root>

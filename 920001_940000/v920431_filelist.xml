@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>2</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>773</payloadOffset>
+<fileHash>ovmvWciD4Y3r/Fvf/VbJzW3egGltEpmJ9PhnPFvv1iQ=</fileHash>
+<fileSize>152635</fileSize>
+<metadataHash>TiZkiw1N4jNNGP/6hmkzIeqxGXGGC9KfJH2R0jGHNjQ=</metadataHash>
+<metadataSize>1077</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_RNA-AN00_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_RNA-AN00_all_cn.zip</spath>
+<dpath>update_full_cust_RNA-AN00_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>BC7AE26DAFAA2376BE3915E870C98900B9FD9AD219E8FA7C40DBF7E2C7D50D8D</sha256>
+<size>159801</size>
+</file>
+</files>
+</root>

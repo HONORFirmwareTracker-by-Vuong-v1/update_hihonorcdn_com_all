@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>318060702</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>799</payloadOffset>
+<fileHash>BEqafkEAEM1nzdAZyPb6Jg1zdb/mhwcOtpWF+u2tLyA=</fileHash>
+<fileSize>282794340</fileSize>
+<metadataHash>bdzhbNUwHGw3lEHb8eWTzRCPpZTyu5QtP/Mf8UOjKN4=</metadataHash>
+<metadataSize>16231</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_JDY-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_JDY-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_JDY-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>E3A9FFA568029354BD4D28FA73FCE960D756238C16C9594A578BEA995B71CE37</sha256>
+<size>282801535</size>
+</file>
+</files>
+</root>

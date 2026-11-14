@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>2</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>798</payloadOffset>
+<fileHash>7ekSYBrQ2CnrcP0mI9WSlO1A/aEdQtdX3hs1wTus3KI=</fileHash>
+<fileSize>122524165</fileSize>
+<metadataHash>7FJKodyileetFBwkpRv9S5hmFsNnZp3AE00CSlEjC5Y=</metadataHash>
+<metadataSize>15891</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_RNA-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_RNA-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_RNA-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>ED7B2BDA0734F50ECEF9AA9E084019082F93491F6393099032B40578425A0CBF</sha256>
+<size>122531358</size>
+</file>
+</files>
+</root>

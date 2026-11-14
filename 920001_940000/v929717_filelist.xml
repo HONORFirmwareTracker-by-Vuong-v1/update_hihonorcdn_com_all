@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1549110048</compressCowSize>
+<cowsize>2280158224</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>3TsSqf2ty5m7i4wl98TJBUfV7pzu6GjRT4UVmu8ZNbM=</fileHash>
+<fileSize>1433340478</fileSize>
+<metadataHash>ruw0sUBzWI2XFvMacZgEB5UJ/e01qkH/nW2zZM6YsMo=</metadataHash>
+<metadataSize>60894</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_MTN-AN00_all_cn_R201.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_MTN-AN00_all_cn_R201.zip</spath>
+<dpath>update_full_preload_MTN-AN00_all_cn_R201.zip</dpath>
+<operation>c</operation>
+<sha256>20166F6BE5AC56EB954C11D2A095FEF33EC4E257BAAF2C473808FF27C8B653E8</sha256>
+<size>1433347697</size>
+</file>
+</files>
+</root>

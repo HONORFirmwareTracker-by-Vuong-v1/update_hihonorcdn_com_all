@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1781093900</compressCowSize>
+<cowsize>2710070272</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>/8omsZKx5zJs86VyGtnSiiSeDrflw5f8YVRq1mUM2+8=</fileHash>
+<fileSize>1654245344</fileSize>
+<metadataHash>6r/6GvhONJZTSkg++Rw9LvxGJfdVYOy75atD2wmbxJY=</metadataHash>
+<metadataSize>72325</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_FLC-AN00_all_cn_R104.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_FLC-AN00_all_cn_R104.zip</spath>
+<dpath>update_full_preload_FLC-AN00_all_cn_R104.zip</dpath>
+<operation>c</operation>
+<sha256>0577A7EA5EF22A7029C6776645F26548D94994DBFC72913A19E30B5EA504225F</sha256>
+<size>1654252563</size>
+</file>
+</files>
+</root>

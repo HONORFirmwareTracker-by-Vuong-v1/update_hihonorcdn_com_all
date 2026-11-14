@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>videoframeinterpolate</pluginName>
+	<versionCode>110197005</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>cfe80b717c7f0c2a4974a5ebe55645d1efb087c32785ba8ecf24dd4cf096a719</sha256>
+			<size>13531924</size>
+		</file>
+	</files>
+</root>

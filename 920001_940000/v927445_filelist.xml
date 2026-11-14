@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1814191388</compressCowSize>
+<cowsize>2280158224</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>8oHT3WNm4iWAH2oPTvUfm+Z60Cp5M2LaKDbI2EQwiGA=</fileHash>
+<fileSize>1688384200</fileSize>
+<metadataHash>1WwZ1mMiXl0EMdlmYKySDmEsmRGWYoAVA16mCszzTfw=</metadataHash>
+<metadataSize>61154</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_AMP-AN00_all_cn_R201.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_AMP-AN00_all_cn_R201.zip</spath>
+<dpath>update_full_preload_AMP-AN00_all_cn_R201.zip</dpath>
+<operation>c</operation>
+<sha256>63E893ACD501CE02B583E857E05FF5989BF8A5A6ABC5D1B6C4A090184E21FA63</sha256>
+<size>1688391420</size>
+</file>
+</files>
+</root>

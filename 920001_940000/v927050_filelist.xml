@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1608696692</compressCowSize>
+<cowsize>1656364272</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>LjzmxI7+F40QKkv6JyrNFvyO+Sk1wv2CxNCxhl/l53Y=</fileHash>
+<fileSize>1504968429</fileSize>
+<metadataHash>043HmPKEKX/Jv2U18hO9tw0795LZusA4wKO7G7LbLE8=</metadataHash>
+<metadataSize>44662</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_PGT-AN10_all_cn_R208.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_PGT-AN10_all_cn_R208.zip</spath>
+<dpath>update_full_preload_PGT-AN10_all_cn_R208.zip</dpath>
+<operation>c</operation>
+<sha256>10D96B0A811B55573A33F279228AF997DD77006FF7504BE18DB2476536AF935D</sha256>
+<size>1504975651</size>
+</file>
+</files>
+</root>

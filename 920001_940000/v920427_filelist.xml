@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>2</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>798</payloadOffset>
+<fileHash>XrlHaApew29SEPwdJzS0NuLpmOpiC5kAI1fp1DNP5j4=</fileHash>
+<fileSize>122526937</fileSize>
+<metadataHash>W0oVpGF5AhBUouF/2Rx5EOt7U935Vf/hgD7N2BCurSY=</metadataHash>
+<metadataSize>15891</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_NTH-AN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_NTH-AN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_NTH-AN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>3DBC849D666D18EA5AF0F831A8EC33EB64FE456B136627926E0EBC435FAC46CF</sha256>
+<size>122534129</size>
+</file>
+</files>
+</root>

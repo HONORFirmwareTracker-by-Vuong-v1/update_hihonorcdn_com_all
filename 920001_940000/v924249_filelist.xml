@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>featureextract</pluginName>
+	<versionCode>110606006</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>917d686cf1a5c1079b2e0ff8fb7c9c3c28736ca1bd6a011ba41cbbc83bf51d1f</sha256>
+			<size>359703795</size>
+		</file>
+	</files>
+</root>

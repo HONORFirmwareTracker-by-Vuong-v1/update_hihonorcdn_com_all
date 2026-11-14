@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>13139023</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>774</payloadOffset>
+<fileHash>lWNL2pas3kEmJO72KVhRc0qzGC0QKK0bkCqXRU3y0HY=</fileHash>
+<fileSize>152787</fileSize>
+<metadataHash>rAjq9+5e6OZtVUPB3bREgKwhkF7k85Py1GwrDXfj200=</metadataHash>
+<metadataSize>1091</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_JDY-AN60_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_JDY-AN60_all_cn.zip</spath>
+<dpath>update_full_cust_JDY-AN60_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>9F001F9D2AAB9A592162B5120123BE26A3D2C456E67B5084D229C8C3CC8C4039</sha256>
+<size>159955</size>
+</file>
+</files>
+</root>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>1088430080</cowsize>
+<payloadOffset>743</payloadOffset>
+<fileHash>a+SP0bpKaqAqwGa4p/iPQ4+qDz/vrG/+mvYHAd+fAw8=</fileHash>
+<fileSize>270661434</fileSize>
+<metadataHash>nOHjB6lFSf4C23lbqP9d0BxKEG+SHF3ryaJrM70sfes=</metadataHash>
+<metadataSize>28176</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_DIO-AN00_demo_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_DIO-AN00_demo_cn.zip</spath>
+<dpath>update_full_cust_DIO-AN00_demo_cn.zip</dpath>
+<operation>c</operation>
+<sha256>8B58F85B428B642508677D5B633F4793B67FF877FC56820B5CACD4C50FF78738</sha256>
+<size>270668578</size>
+</file>
+</files>
+</root>

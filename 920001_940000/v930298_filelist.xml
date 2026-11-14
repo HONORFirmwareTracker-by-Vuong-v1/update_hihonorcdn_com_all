@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>faceenhance</pluginName>
+	<versionCode>110105005</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>6ce5b1a3f72a9ad3bf2b8626bff7602bed8f4946accec29f753082038e90ec96</sha256>
+			<size>70341057</size>
+		</file>
+	</files>
+</root>

@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>imagequality</pluginName>
+	<versionCode>110103005</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>2c26883245675cc94b27c589453af7bdb5ea4b6b4d0b0cb8530a7f3d861054e9</sha256>
+			<size>10637485</size>
+		</file>
+	</files>
+</root>

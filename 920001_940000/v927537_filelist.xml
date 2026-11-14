@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1967894673</compressCowSize>
+<cowsize>2710070272</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>Ca9+uQGNBJbWsAbNicgFMQszuQ24uHcZfjrlEAcRDQc=</fileHash>
+<fileSize>1828342661</fileSize>
+<metadataHash>YEX7XYuRKzuQ22h2+blwcHhDpyFIN20B6D6TQmQjvck=</metadataHash>
+<metadataSize>72534</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_ELI-TN00_cmcc_cn_R104.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_ELI-TN00_cmcc_cn_R104.zip</spath>
+<dpath>update_full_preload_ELI-TN00_cmcc_cn_R104.zip</dpath>
+<operation>c</operation>
+<sha256>DC3F45D13D611E7DC6DF4E17DF6BE535DEE69A0C41347981B94C30DF79A325F0</sha256>
+<size>1828349882</size>
+</file>
+</files>
+</root>

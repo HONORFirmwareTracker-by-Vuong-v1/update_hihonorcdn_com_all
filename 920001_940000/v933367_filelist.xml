@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>vlm</pluginName>
+	<versionCode>100110034</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>0938807ac4610692bd11feefcfa8c16e68e4d5c8a85df862acb9d269972584f1</sha256>
+			<size>292000541</size>
+		</file>
+	</files>
+</root>

@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>facefraud</pluginName>
+	<versionCode>110615004</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>5598bbf5a30fb1142fddc3554c17c2d61d7b489ebb37d781945cd7de0db81156</sha256>
+			<size>25677591</size>
+		</file>
+	</files>
+</root>

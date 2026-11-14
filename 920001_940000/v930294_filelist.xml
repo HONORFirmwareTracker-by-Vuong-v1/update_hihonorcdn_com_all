@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>similarImageBest</pluginName>
+	<versionCode>110100004</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>75d61592183186785a38914c303c58084a100a53dd9b6eabb4daefd3bc22b6bb</sha256>
+			<size>19948142</size>
+		</file>
+	</files>
+</root>

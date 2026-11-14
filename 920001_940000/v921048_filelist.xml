@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>1214750720</cowsize>
+<payloadOffset>742</payloadOffset>
+<fileHash>0xV0IA885mj2uZ5QDMgAjo95eGpi2GFat9Z5CjVKUUY=</fileHash>
+<fileSize>505744100</fileSize>
+<metadataHash>zgJnrFlA6ZrHvOqvMOrkVVaeBiWCaGrqyGji8nbhXxs=</metadataHash>
+<metadataSize>32134</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="preload" package="update_full_preload_FNE-N29_def_meafnaf_R2.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBP version="NA"/>
+<files>
+<file>
+<spath>update_full_preload_FNE-N29_def_meafnaf_R2.zip</spath>
+<dpath>update_full_preload_FNE-N29_def_meafnaf_R2.zip</dpath>
+<operation>c</operation>
+<sha256>CC1C61768FF6F3968DD9D9F7F6701EF0C955AD76DC5CC570CB04C2E399AC0030</sha256>
+<size>505751256</size>
+</file>
+</files>
+</root>

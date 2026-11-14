@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>1797342840</compressCowSize>
+<cowsize>2280158224</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>VyrpLQ+xckRqwCCJvnvzaMOgSKIubcnbQprcABgEato=</fileHash>
+<fileSize>1671926487</fileSize>
+<metadataHash>aBUxL0ZZfpE/P9YXKC6MVsj3qxG0lGH8zBZa/qq639A=</metadataHash>
+<metadataSize>61142</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_AMM-TN00_cmcc_cn_R202.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_AMM-TN00_cmcc_cn_R202.zip</spath>
+<dpath>update_full_preload_AMM-TN00_cmcc_cn_R202.zip</dpath>
+<operation>c</operation>
+<sha256>7A9035D6499079970BFE9CABDB6ED4FB59F3B37D04E56E231A02AB44699C4354</sha256>
+<size>1671933712</size>
+</file>
+</files>
+</root>
