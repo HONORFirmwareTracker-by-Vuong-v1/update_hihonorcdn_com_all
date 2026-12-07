@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>774</payloadOffset>
+<fileHash>JRDx6z/RDVL9jyC3XiYpMlSI4NfWmvZdkxYutSAgS/A=</fileHash>
+<fileSize>154565</fileSize>
+<metadataHash>hqluRNa41k837SxpKxt/7YHloGhwHn+D94YL9YJhdz4=</metadataHash>
+<metadataSize>1077</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_NLA-AN00A_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_NLA-AN00A_all_cn.zip</spath>
+<dpath>update_full_cust_NLA-AN00A_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>137D3C6E6C7E51416578B2799F67F862A8F4CC7D1D0501F8DA03DA9342C70AE8</sha256>
+<size>161734</size>
+</file>
+</files>
+</root>

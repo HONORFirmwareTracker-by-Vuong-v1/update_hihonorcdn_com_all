@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>dcota</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>0</cowsize>
+<payloadOffset>830</payloadOffset>
+<fileHash>zIyd9uk/fWsyHf0BGG6xS9NQdeb6RTuKLJoAeIKkCD4=</fileHash>
+<fileSize>5889987268</fileSize>
+<metadataHash>fupsnom/4R/rSkN65yn3No68Nmt2sRCA9zC2HpTcu8Q=</metadataHash>
+<metadataSize>330445</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="dcota" package="update_full_base.zip" precut_size="1965737637" subpath=""/>
+<userlicense language="default" version="202003"/>
+<files>
+<file>
+<spath>update_full_base.zip</spath>
+<dpath>update_full_base.zip</dpath>
+<operation>c</operation>
+<sha256>CA59DC37946411D629E2DC13D148B541FA74A49C9044A0F1100BA24228C6CCCD</sha256>
+<size>812980186</size>
+</file>
+</files>
+</root>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>1989517312</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>1/TZ3A2AhdV5sCqfbAL6QCpZ12bdguwRsv2Sqp7XaWA=</fileHash>
+<fileSize>1211752353</fileSize>
+<metadataHash>7i/BTLsOYFeqpfsmdW83RuUYHLJ4lp0uyLUBP5LbxGw=</metadataHash>
+<metadataSize>53163</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_ELN2-W09_all_cn_R105.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_ELN2-W09_all_cn_R105.zip</spath>
+<dpath>update_full_preload_ELN2-W09_all_cn_R105.zip</dpath>
+<operation>c</operation>
+<sha256>86FBD95050779BD5D0D859741CF9AE283A0A5A21D7706D8A84F3A88C0FE8D17D</sha256>
+<size>1211759572</size>
+</file>
+</files>
+</root>

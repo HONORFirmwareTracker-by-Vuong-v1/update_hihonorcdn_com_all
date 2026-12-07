@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>799</payloadOffset>
+<fileHash>xopkpYC+IpNGI7ZJQ6J6ZrXQVAkaYZQtkycmQdWMr+A=</fileHash>
+<fileSize>242332979</fileSize>
+<metadataHash>GoXTmwuHPa0zRHzr+ZS1p/Dz4dPOQ//q627NDHTSSj8=</metadataHash>
+<metadataSize>16025</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_WDY-TN00_cmcc_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_WDY-TN00_cmcc_cn.zip</spath>
+<dpath>update_full_cust_WDY-TN00_cmcc_cn.zip</dpath>
+<operation>c</operation>
+<sha256>F12BF01E9FDCC3913B446085EF6F35394395AA985A0F33ADAD6CC0E78AA9B0A5</sha256>
+<size>242340187</size>
+</file>
+</files>
+</root>

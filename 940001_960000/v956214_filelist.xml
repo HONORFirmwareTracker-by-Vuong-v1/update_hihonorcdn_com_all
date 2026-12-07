@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.visionengine</packageName>
+	<pluginName>optimizedimagesegment</pluginName>
+	<versionCode>110110007</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>9cb6797c45be86ad9a43c9ae66c0789648cf1ac0b539e44ff0cca893c1e1eac3</sha256>
+			<size>168814601</size>
+		</file>
+	</files>
+</root>

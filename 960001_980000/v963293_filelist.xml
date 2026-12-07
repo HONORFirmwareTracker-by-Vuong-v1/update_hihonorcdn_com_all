@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>911581184</cowsize>
+<payloadOffset>734</payloadOffset>
+<fileHash>iY3jtv1zwHKwUmWBB8Wa441UiS4mmpvHRhVkPGK8ENw=</fileHash>
+<fileSize>39477207</fileSize>
+<metadataHash>r5WndCRUkNxjp8bY9TqV4ZHcdkJXPSH/85onPHsLtNQ=</metadataHash>
+<metadataSize>23382</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_FNE-N29_opr_eea.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_FNE-N29_opr_eea.zip</spath>
+<dpath>update_full_cust_FNE-N29_opr_eea.zip</dpath>
+<operation>c</operation>
+<sha256>37236BF72799BBB7EB278E009D2C2995676ED75DED3D54312D0108835519D0FA</sha256>
+<size>39484339</size>
+</file>
+</files>
+</root>

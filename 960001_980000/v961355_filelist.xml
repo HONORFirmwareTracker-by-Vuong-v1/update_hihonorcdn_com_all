@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>44179456</cowsize>
+<payloadOffset>774</payloadOffset>
+<fileHash>ZsILDtO0YZr2UKsJNia+WutMD9FiuqxFPVL9lfJcm94=</fileHash>
+<fileSize>108423</fileSize>
+<metadataHash>ri17x7s2WvDD3Z2G8eqd4JIjb2+T5VYhAk5+iEbkZr8=</metadataHash>
+<metadataSize>1077</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_WDY-AN40_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_WDY-AN40_all_cn.zip</spath>
+<dpath>update_full_cust_WDY-AN40_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>CB72E27AE856B227D9C921213228125F690A4DD4269FF6A07AE0987FF4982FC6</sha256>
+<size>115592</size>
+</file>
+</files>
+</root>

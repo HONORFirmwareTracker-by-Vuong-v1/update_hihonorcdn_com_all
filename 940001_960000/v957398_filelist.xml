@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>preload</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>2069426462</compressCowSize>
+<cowsize>2499329072</cowsize>
+<payloadOffset>807</payloadOffset>
+<fileHash>szj/rKoGDZ3yGbNTBrnIQYoa+xATHQruQfIHz6jcGeQ=</fileHash>
+<fileSize>1916241798</fileSize>
+<metadataHash>l8C2kY53n4naqaSOPXoJOsnSetgmzXMDO4qTqIhiD/Y=</metadataHash>
+<metadataSize>67144</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="preload" package="update_full_preload_CLE-AN00_all_cn_R201.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_preload_CLE-AN00_all_cn_R201.zip</spath>
+<dpath>update_full_preload_CLE-AN00_all_cn_R201.zip</dpath>
+<operation>c</operation>
+<sha256>BC641A006798AF73211569C4018EC9B7EEF0422E2BDCE709FD3FBA6659D647E6</sha256>
+<size>1916249013</size>
+</file>
+</files>
+</root>

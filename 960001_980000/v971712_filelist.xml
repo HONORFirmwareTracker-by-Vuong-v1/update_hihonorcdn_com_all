@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.android.launcher</packageName>
+	<pluginName>launcherpreloadplugin</pluginName>
+	<versionCode>170001004</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>f1e7cb4841bc712c6d88441f4400ba9bd8e591ef7180c5204510d06d5f9cb323</sha256>
+			<size>914148</size>
+		</file>
+	</files>
+</root>

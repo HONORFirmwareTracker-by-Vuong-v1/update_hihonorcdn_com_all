@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>base</packageSolution>
+<sdkVersion>37</sdkVersion>
+<securityPatch>2026-11-01</securityPatch>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>1</supportCowCompress>
+<ForceCowCompress>1</ForceCowCompress>
+<compressCowSize>6809760246</compressCowSize>
+<cowsize>9599087240</cowsize>
+<superFreeSize>892338176</superFreeSize>
+<payloadOffset>828</payloadOffset>
+<fileHash>pe/rsMFxxy1BugeOOEEUV/0+NOf9sGY97CZ/6Gjf1us=</fileHash>
+<fileSize>5904869091</fileSize>
+<metadataHash>wW8KEa/BZp/V5B8NyVyrYJ8a+w467ob8xKBnIKhl8s4=</metadataHash>
+<metadataSize>275723</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="base" package="update_full_base.zip" precut_size="0" subpath=""/>
+<userlicense language="default" version="202003"/>
+<files>
+<file>
+<spath>update_full_base.zip</spath>
+<dpath>update_full_base.zip</dpath>
+<operation>c</operation>
+<sha256>DCAE26718DE06C0500F85234542D4992E14FB912D3CCAFAAC75123A6C2F82BBE</sha256>
+<size>5904876733</size>
+</file>
+</files>
+</root>
