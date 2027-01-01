@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.android.launcher</packageName>
+	<pluginName>yoyo</pluginName>
+	<versionCode>15050708</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>c536d93386b4a0cca697b52f1da3627f5aac5abd16d3ae63ebae098b6fdbe64c</sha256>
+			<size>985296</size>
+		</file>
+	</files>
+</root>

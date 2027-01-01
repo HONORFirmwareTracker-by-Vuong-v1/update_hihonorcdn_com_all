@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<cowsize>44179456</cowsize>
+<payloadOffset>717</payloadOffset>
+<fileHash>+OfLDqxW16XR+9htJjCgtDo8WBFoFaeDsZFlqGd4H3A=</fileHash>
+<fileSize>284521</fileSize>
+<metadataHash>pkB8AtDNQSNt8IKimtb0h7ZD93LM7Fe4mNlWRtZycic=</metadataHash>
+<metadataSize>1079</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<preAdjustFeature>false</preAdjustFeature>
+<vendorInfo name="cust" package="update_full_cust_BRT-W09_all_cn.zip" precut_size="0" subpath=""/>
+<GROUP version="NA"/>
+<GBC version="NA"/>
+<files>
+<file>
+<spath>update_full_cust_BRT-W09_all_cn.zip</spath>
+<dpath>update_full_cust_BRT-W09_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>2DBA4FA7181F87A050A10FADB955196A94BEC086F92A624756D0B099511B7ECA</sha256>
+<size>291634</size>
+</file>
+</files>
+</root>

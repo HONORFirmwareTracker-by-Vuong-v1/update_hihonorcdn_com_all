@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.android.launcher</packageName>
+	<pluginName>yoyocardstack</pluginName>
+	<versionCode>17010243</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>e5dbf1e7f8aa9957caf2c71e1e563d99c3bcd9a88701a83a882c138b3a13f048</sha256>
+			<size>4370604</size>
+		</file>
+	</files>
+</root>

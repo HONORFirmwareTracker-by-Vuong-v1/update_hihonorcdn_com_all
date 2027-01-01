@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<component>
+<name>TCPU</name>
+<compress>0</compress>
+</component>
+<maxStashInfo>52428800</maxStashInfo>
+<supportPKI>1</supportPKI>
+<packageType>full</packageType>
+<packageSolution>cust</packageSolution>
+<VirtualAB>
+<support>1</support>
+<supportCowCompress>0</supportCowCompress>
+<ForceCowCompress>0</ForceCowCompress>
+<compressCowSize>0</compressCowSize>
+<cowsize>616833024</cowsize>
+<payloadOffset>799</payloadOffset>
+<fileHash>p6N7bTTJchDsJZ6JyQun+nTosF7O62c80hhsiHOMoVA=</fileHash>
+<fileSize>117384826</fileSize>
+<metadataHash>H4ECRV91V+KGnANcpRDE4IfgKDfVsIWWmYaQwppdydY=</metadataHash>
+<metadataSize>15897</metadataSize>
+<powerWash>0</powerWash>
+<switchSlotOnReboot>1</switchSlotOnReboot>
+<runPostInstall>1</runPostInstall>
+</VirtualAB>
+<vendorInfo name="cust" package="update_full_cust_ELN2-W09Z_all_cn.zip" precut_size="0" subpath=""/>
+<files>
+<file>
+<spath>update_full_cust_ELN2-W09Z_all_cn.zip</spath>
+<dpath>update_full_cust_ELN2-W09Z_all_cn.zip</dpath>
+<operation>c</operation>
+<sha256>D236A9DB1256EB76E11B458506679A4EE179FECDE65B3A1461655084A8924DD4</sha256>
+<size>117392032</size>
+</file>
+</files>
+</root>

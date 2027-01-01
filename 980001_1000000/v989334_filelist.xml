@@ -1,0 +1,14 @@
+<root>
+	<packageName>com.hihonor.wallpapereditor</packageName>
+	<pluginName>ThemeEditorGoodsPlugin</pluginName>
+	<versionCode>110000015</versionCode>
+	<packageType>full</packageType>
+	<files>
+		<file>
+			<spath>update_plugin.zip</spath>
+			<dpath>update_plugin.zip</dpath>
+			<sha256>889d706d1febb3c647afc959dd24414ee4b0bd2b9c9892d202effa7ea51f2f35</sha256>
+			<size>13804972</size>
+		</file>
+	</files>
+</root>
