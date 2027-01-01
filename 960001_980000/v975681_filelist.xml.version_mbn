@@ -1,0 +1,17 @@
+v975681 send: b'GET /TDS/data/bl/files/v975681/f1/full/ckb.zip%0Ahy.zip%0Asr-Cyrl.zip%0Aha.zip HTTP/1.1\r\nHost: update.hihonorcdn.com\r\nUser-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/145.0\r\nAccept-Encoding: gzip, deflate, zstd\r\nAccept: */*\r\nConnection: keep-alive\r\n\r\n'
+reply: 'HTTP/1.1 400 Bad Request\r\n'
+header: Date: Fri, 01 Jan 2027 08:41:47 GMT
+header: Content-Type: application/xml
+header: Set-Cookie: tgw_l7_route=3e5d18ee87849f738071d92e5da206d9; Expires=Fri, 01-Jan-2027 08:51:47 GMT; Path=/; sameSite=None; Secure
+header: Server: nginx
+header: Content-Disposition: attachment; filename="ckb.zip hy.zip sr-Cyrl.zip ha.zip";
+header: x-cos-request-id: NmIzNzY2Y2JfOF8zNDc0OWMxZV8xMmIzYV8xMGYzODIz
+header: x-cos-trace-id: OGVmYzZiMmQzYjA2OWNhODk0NTRkMTBiOWVmMDAxODc1NGE1MWY0MzY2NTg1MzM1OTY3MDliYzY2YTQ0ZThhMGVjZDdhNTA3MWQ0ZjE4NWNhYjYzMTYzMTU0NzkzNDky
+header: Last-Modified: Fri, 01 Jan 2027 08:41:47 GMT
+header: Content-Length: 372
+header: Connection: keep-alive
+header: EO-LOG-UUID: 16670026047975761855
+header: EO-Cache-Status: MISS http://update.hihonorcdn.com/TDS/data/bl/files/v975681/f1/full/ckb.zip
+hy.zip
+sr-Cyrl.zip
+ha.zip
